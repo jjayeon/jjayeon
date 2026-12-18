@@ -1,6 +1,6 @@
 # Hi, I'm Autumn.
 
-I do fractional contract work on technical writing, developer relations, marketing, and social media for tech startups and developers—if it involves communicating, I'm the writer you want. Recently onboarded at [Elide](https://elide.dev/).
+I do fractional contract work on technical writing, developer relations, marketing, and social media for tech startups and developers—if it involves writing, branding, interviews, podcasts, or anything related to communication, I'm the writer you want. Recently onboarded at [Elide](https://elide.dev/).
 
 For recent personal projects, see my pinned repositories below.
 
