@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Autumn.
 
-<!--
-**jjayeon/jjayeon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I do fractional contract work on technical writing, developer relations, marketing, and social media for tech startups and developers—if it involves communicating, I'm the writer you want. Recently onboarded at [Elide](https://elide.dev/).
 
-Here are some ideas to get you started:
+For recent personal projects, see my pinned repositories below.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm based in Seoul, South Korea, and I speak fluent English and competent Korean.
+
+Get in touch:
+
+- email: autumn.chiu.136@gmail.com (preferred)
+- Discord: autumnchiu
+- KakaoTalk: autmchiu
